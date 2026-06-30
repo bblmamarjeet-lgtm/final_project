@@ -1,0 +1,21 @@
+{
+  "capture_box": {
+    "top": 97,
+    "left": 263,
+    "width": 1648,
+    "height": 950
+  },
+  "shelf_rois": [
+    {
+      "center": [
+        434.5,
+        241.0
+      ],
+      "size": [
+        55.0,
+        86.0
+      ],
+      "angle": -12.0
+    }
+  ]
+}
